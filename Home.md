@@ -1,2 +1,2 @@
-# Welcome to the conceptualising-an-algorithm_P1 wiki!
+# Conceptualising an algorithm - Project Group 1
 
