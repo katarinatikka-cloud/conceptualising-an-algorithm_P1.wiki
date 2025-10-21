@@ -4,7 +4,7 @@
 2. Defining a specific problem or need for the data, that can be resolved algorithmically - **chosing the right cereal for you**
 3. Modelling (or fine-tuning the pre-existing model of) your data in a way that it becomes relevant for your algorithm - **possibly clean up the data attributes that aren't needed**.
 ## Curate a dataset
-50 items - well-formed in .xml or .csv
+50 items - well-formed in .xml or .csv - **77 cereal records**
 * If you are collecting your own data: map it onto your data model. 
 * If you are starting from a dataset developed by others: clean the dataset and make relevant changes to the way it is modelled. 
 ## Algorithm Design
