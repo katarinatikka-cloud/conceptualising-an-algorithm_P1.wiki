@@ -27,7 +27,7 @@ For example (but feel free to be creative here):
 * a home page called index.html **Done**
 * a page on the dataset called dataset.html **Done**
 * a page on the purpose and design of the algorithm called algorithm.html **Done**
-* a page on the people involved in the assignment, and the way you divided the work called people.html **Done**
+* a page on the people involved in the assignment, and the way you divided the work called people.html **Done, and a table with group members has been added**
 * Your website should contain a _motivation for the choices you made_ when you were conceptualising your dataset and algorithm. This motivation can be written on a separate page, or added to other pages where relevant. (e.g. choices pertaining to the dataset on the page describing the dataset; choices pertaining to the algorithm design on the page describing the algorithm; choices pertaining to the division of labor on the page describing the contributors). **Algorithm page has some design choices presented in paragraphs**
 
 ## Publish
